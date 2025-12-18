@@ -1,0 +1,4 @@
+1;john;1234;Admin
+2;alice;pass;Marketing
+3;bob;inventory123;Inventory
+4;sara;sales2025;Sales

@@ -1,0 +1,5 @@
+1001,1,Black Friday Sale,15.0,2026-01-01
+1002,2,New Year Discount,10.0,2026-02-01
+1003,3,Clearance Offer,25.0,2026-03-15
+1004,3,Limited Time Deal,20.0,2026-01-20
+1005,4,Stock Reduction,30.0,2026-04-30
